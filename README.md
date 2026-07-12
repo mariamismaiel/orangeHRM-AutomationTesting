@@ -1,4 +1,4 @@
-# 🚀 OrangeHRM Automation Assessment Framework
+# 🚀 OrangeHRM Automation Framework
 
 A production-ready Hybrid Test Automation Framework built to validate the features of the OrangeHRM web application. This project automates both User Management workflows via the User Interface (UI) and Recruitment workflows utilizing backend Web APIs.
 
@@ -58,8 +58,6 @@ Ensure you have the following software engines configured on your local operatin
 
 * **Java Development Kit (JDK):** Version 17 or higher.
 * **Apache Maven:** Version 3.8+ compilation build tool.
-* **Google Chrome:** Installed locally matching the system pathing targets.
-
 ---
 
 ## ⚙️ Core Parameters Configuration
@@ -70,7 +68,7 @@ Modify the execution environmental variables inside `src/main/resources/config.p
 base.url=https://opensource-demo.orangehrmlive.com/
 browser=chrome
 headless=false
-explicit.wait=15
+explicit.wait=30
 ```
 
 ---
@@ -88,6 +86,7 @@ mvn clean test
 ```bash
 mvn test -Dtest=AdminTest
 mvn test -Dtest=CandidateApiTest
+mvn test -DsuiteXmlFile=testng.xml
 ```
 
 ---
