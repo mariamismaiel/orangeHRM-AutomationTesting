@@ -1,0 +1,13 @@
+{
+  "login": {
+    "username": "Admin",
+    "password": "admin123"
+  },
+
+  "newUser": {
+    "employeeName": "S",
+    "role": "Admin",
+    "status": "Enabled",
+    "password": "Password@123"
+  }
+}
